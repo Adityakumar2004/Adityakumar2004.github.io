@@ -103,17 +103,17 @@
             </script>
           </td>
           <td style="padding:16px 20px;width:75%;vertical-align:middle">
-            <span class="papertitle">Peg in Hole RL</span>
-            <span style="float:right;color:#777;">May 2025 – Present</span>
+            <span class="papertitle">RL on Manipulation Tasks</span>
+            <span style="float:right;color:#777;">May 2025 – April 2026</span>
             <br><br>
             <ul style="margin:0;padding-left:18px;">
-              <li>Built and trained PPO and PPO+LSTM agents for peg-in-hole assembly in Isaac Lab.</li>
-              <li>Explored Differential IK and Operational Space Control (OSC) as low-level controllers for the agent.</li>
-              <li>Estimated inertial parameters for improved gravity compensation using torque data.</li>
-              <li>Currently reducing the gap between sim and real and making the policy robust to the difference.</li>
+              <li>Built and trained PPO and PPO+LSTM agents for peg-in-hole and drawer-pull tasks in Isaac Lab and mjlab.</li>
+              <li>Explored Differential IK and Operational Space Control (OSC) as low-level controllers for deploying RL policies on real hardware.</li>
+              <li>Estimated inertial parameters from torque data using least-squares regression to improve gravity compensation.</li>
+              <li>Worked on reducing the sim-to-real gap, including matching the response of the simulation model and real robot to control inputs.</li>
             </ul>
             <br>
-            Demonstrations: <a href="https://youtu.be/DpaqLlEZf2U">Simulation</a> &nbsp;/&nbsp; <a href="https://www.youtube.com/shorts/pQlizxiw-A4">Real Robot (OSC)</a>
+            Demonstrations: <a href="https://youtu.be/5z8b58e5Oa0">Drawer Pull</a> &nbsp;/&nbsp; <a href="https://www.youtube.com/shorts/pQlizxiw-A4">peg-in-hole</a>
           </td>
         </tr>
 
@@ -255,7 +255,7 @@
             <span class="papertitle">Object Picking</span>
             <br><br>
             <ul style="margin:0;padding-left:18px;">
-              <li>Built an object picking pipeline using YOLO and Intel RealSense for detection and depth-based position estimation.</li>
+              <li>Built an object picking pipeline using YOLO and Intel RealSense for detection and depth-based position estimation [<a href="https://youtube.com/shorts/t_NPLF1ygOw">video</a>]</li>
               <li>Designed a state machine for pick-and-place execution.</li>
               <li>Applied Differential Inverse Kinematics (Diff IK) for low-level control.</li>
             </ul>
@@ -287,8 +287,8 @@
             <span class="papertitle">System Identification</span>
             <br><br>
             <ul style="margin:0;padding-left:18px;">
-              <li>Tuned mass parameters for improved passive gravity compensation [<a href="https://drive.google.com/file/d/1WxPv8pfFvvTeNXZECETmMDsifBTVeF2Y/view">video</a>]</li>
-              <li>Estimated armature, friction, and damping using CMA-ES by matching real and simulated joint responses to excitation (chirp) trajectories applied in end-effector space [<a href="https://drive.google.com/file/d/1-nUTisSHdCROjxkQ3kG3XOMuM3ZvGIqR/view">video</a>]</li>
+              <li>Tuned mass parameters for improved passive gravity compensation [<a href="https://youtube.com/shorts/B8zDubweOWg">video</a>]</li>
+              <li>Estimated armature, friction, and damping using CMA-ES by matching real and simulated joint responses to excitation (chirp) trajectories applied in end-effector space [<a href="https://youtu.be/wDPFReXeKZ0">video</a>]</li>
             </ul>
           </td>
         </tr>
