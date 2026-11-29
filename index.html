@@ -24,7 +24,7 @@
               My interests lie in robot learning and control. I am fascinated by problems that involve physical interaction, where perception, decision-making, and control must work together under uncertainty.
             </p>
             <p>
-              Currently working on manipulation tasks at <a href="https://www.lsquarelabs.com/">lsquarelabs</a>.
+              Currently working as a Robotics Intern at <a href="https://www.swaayattrobots.com/">Swaayatt Robots</a>.
             </p>
 
             <p style="text-align:center">
@@ -82,7 +82,58 @@
 
       <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
-        <tr bgcolor="#ffffd0" onmouseout="peginhole_stop()" onmouseover="peginhole_start()">
+        <!-- Project: PickWick -->
+        <tr bgcolor="#ffffd0" onmouseout="pickwick_stop()" onmouseover="pickwick_start()">
+          <td style="padding:16px;width:240px;vertical-align:middle">
+            <div style="position:relative;width:240px;height:134px;overflow:hidden;border-radius:4px;">
+              <div id="pickwick_image" style="position:absolute;top:0;left:0;width:240px;height:134px;opacity:0;transition:opacity .2s ease-in-out;">
+                <video width="240" height="134" muted autoplay loop style="object-fit:cover;">
+                  <source src="videos/RL%20pick%20reach.mp4" type="video/mp4">
+                </video>
+              </div>
+              <img src="images/pickwick_thumb.jpg" width="240" height="134" style="object-fit:cover;display:block;">
+            </div>
+            <script type="text/javascript">
+              function pickwick_start() {
+                document.getElementById('pickwick_image').style.opacity = "1";
+              }
+              function pickwick_stop() {
+                document.getElementById('pickwick_image').style.opacity = "0";
+              }
+              pickwick_stop();
+            </script>
+          </td>
+          <td style="padding:16px 20px;width:75%;vertical-align:middle">
+            <span class="papertitle">PickWick</span>
+            <br><br>
+            <ul style="margin:0;padding-left:18px;">
+              <li>Implemented two vision-based approaches for object picking: simulation-trained policy distillation and real-world Behavior Cloning (BC).</li>
+              <li>Trained a privileged-information teacher policy in simulation and distilled it into a vision-based student policy.</li>
+              <li>Collected real-world demonstrations and trained a vision-based BC policy.</li>
+              <li>Investigating off-policy RL methods to improve training efficiency.</li>
+              <li>Exploring point-cloud-based geometric representations to enable picking a wider variety of objects.</li>
+            </ul>
+            <br>
+            Demonstrations: <a href="https://youtu.be/HroqdGyV6hY">Distilled Policy</a> &nbsp;/&nbsp; <a href="https://youtu.be/ZI-Aswxb50o">BC Policy</a>
+          </td>
+        </tr>
+
+      </tbody></table>
+
+      <!-- ========== EXPERIENCE ========== -->
+      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        <tr>
+          <td style="padding:16px;width:100%;vertical-align:middle">
+            <h2>Experience</h2>
+            <hr class="section-divider">
+          </td>
+        </tr>
+      </tbody></table>
+
+      <table style="width:100%;border:0px;border-spacing:0px 6px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+        <!-- Experience: IHub Drishti, RL on Manipulation Tasks -->
+        <tr onmouseout="peginhole_stop()" onmouseover="peginhole_start()">
           <td style="padding:16px;width:240px;vertical-align:middle">
             <div style="position:relative;width:240px;height:134px;overflow:hidden;border-radius:4px;">
               <div id="peginhole_image" style="position:absolute;top:0;left:0;width:240px;height:134px;opacity:0;transition:opacity .2s ease-in-out;">
@@ -103,10 +154,10 @@
             </script>
           </td>
           <td style="padding:16px 20px;width:75%;vertical-align:middle">
-            <span class="papertitle">RL on Manipulation Tasks</span>
-            <span style="float:right;color:#777;">May 2025 – April 2026</span>
-            <br><br>
-            <ul style="margin:0;padding-left:18px;">
+            <span class="papertitle">IHub Drishti</span>
+            <span style="float:right;color:#777;">May 2025 – April 2026</span><br>
+            <em>RL on Manipulation Tasks</em>
+            <ul style="margin:6px 0 4px 0;padding-left:20px;">
               <li>Built and trained PPO and PPO+LSTM agents for peg-in-hole and drawer-pull tasks in Isaac Lab and mjlab.</li>
               <li>Explored Differential IK and Operational Space Control (OSC) as low-level controllers for deploying RL policies on real hardware.</li>
               <li>Estimated inertial parameters from torque data using least-squares regression to improve gravity compensation.</li>
@@ -116,20 +167,6 @@
             Demonstrations: <a href="https://youtu.be/5z8b58e5Oa0">Drawer Pull</a> &nbsp;/&nbsp; <a href="https://www.youtube.com/shorts/pQlizxiw-A4">peg-in-hole</a>
           </td>
         </tr>
-
-      </tbody></table>
-
-      <!-- ========== EXPERIENCE ========== -->
-      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-        <tr>
-          <td style="padding:16px;width:100%;vertical-align:middle">
-            <h2>Experience</h2>
-            <hr class="section-divider">
-          </td>
-        </tr>
-      </tbody></table>
-
-      <table style="width:100%;border:0px;border-spacing:0px 6px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
         <!-- Experience 1: TIH IHub Drishti -->
         <tr onmouseout="tih_stop()" onmouseover="tih_start()">
